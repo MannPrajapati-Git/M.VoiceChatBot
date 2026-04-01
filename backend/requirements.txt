@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+SpeechRecognition
+gTTS
+pydub
+google-generativeai
+openai
+groq
+python-dotenv
+imageio-ffmpeg
